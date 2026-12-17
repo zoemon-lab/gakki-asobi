@@ -1,0 +1,27 @@
+{
+  "name": "ガッキアソビ｜たたいて音をだそう",
+  "short_name": "ガッキアソビ",
+  "description": "タブレットやパソコンの画面が楽器になります。小太鼓（ふちでカッ・ロール）、大太鼓（おさえる）、木琴・鉄琴（すべらせてグリッサンド、♯つき・2オクターブも）、バスマスター（8つの箱・ひとり1音の大きな画面）、シンバル（ロール・とめる）、コンガ",
+  "id": "/gakki-asobi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#e11d48",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
